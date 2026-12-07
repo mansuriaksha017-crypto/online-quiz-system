@@ -1,0 +1,79 @@
+.profile-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e0f2fe, #ede9fe);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.profile-card {
+  background: white;
+  width: 100%;
+  max-width: 450px;
+  padding: 35px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.profile-icon {
+  font-size: 70px;
+  margin-bottom: 15px;
+}
+
+.profile-card h1 {
+  color: #2563eb;
+  margin-bottom: 25px;
+}
+
+.profile-details {
+  background: #f1f5f9;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: left;
+  margin-bottom: 25px;
+}
+
+.profile-details p {
+  font-size: 16px;
+  color: #334155;
+  margin: 15px 0;
+  word-break: break-word;
+}
+
+.profile-card button {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 10px;
+  margin-top: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.profile-home-button {
+  background: #2563eb;
+  color: white;
+}
+
+.profile-home-button:hover {
+  background: #1d4ed8;
+}
+
+.profile-logout-button {
+  background: #ef4444;
+  color: white;
+}
+
+.profile-logout-button:hover {
+  background: #dc2626;
+}
+
+@media (max-width: 480px) {
+  .profile-card {
+    padding: 25px 18px;
+  }
+}

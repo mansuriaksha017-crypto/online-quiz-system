@@ -1,0 +1,116 @@
+/* Main Result Page */
+.result-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e0f2fe, #ede9fe);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Result Box */
+.result-box {
+  background: white;
+  width: 100%;
+  max-width: 500px;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Heading */
+.result-box h1 {
+  color: #2563eb;
+  margin-bottom: 15px;
+}
+
+.result-box h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Score Circle */
+.score-circle {
+  width: 150px;
+  height: 150px;
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  font-weight: bold;
+  margin: 25px auto;
+}
+
+/* Result Details */
+.result-box p {
+  color: #555;
+  font-size: 17px;
+  margin: 10px 0;
+}
+
+/* Percentage */
+.result-box h3 {
+  color: #16a34a;
+  font-size: 25px;
+  margin: 20px 0;
+}
+
+/* Buttons */
+.result-box button {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 10px;
+  margin: 10px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Play Again */
+.result-box button:first-of-type {
+  background: #2563eb;
+  color: white;
+}
+
+.result-box button:first-of-type:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+/* Back to Home */
+.result-box button:last-of-type {
+  background: #64748b;
+  color: white;
+}
+
+.result-box button:last-of-type:hover {
+  background: #475569;
+  transform: translateY(-2px);
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .result-box {
+    padding: 25px 15px;
+  }
+
+  .score-circle {
+    width: 120px;
+    height: 120px;
+    font-size: 25px;
+  }
+
+  .result-box h1 {
+    font-size: 26px;
+  }
+
+  .result-box button {
+    width: 100%;
+    margin: 8px 0;
+  }
+}

@@ -1,0 +1,54 @@
+.quiz-selection-page {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: #f4f6fb;
+  text-align: center;
+}
+
+.quiz-selection-page h1 {
+  color: #263568;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.quiz-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.quiz-card {
+  width: 280px;
+  padding: 25px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.quiz-card h2 {
+  color: #263568;
+  margin-bottom: 15px;
+}
+
+.quiz-card p {
+  color: #555;
+  margin: 10px 0;
+}
+
+.quiz-card button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #5268d8;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.quiz-card button:hover {
+  background: #354bb5;
+}
